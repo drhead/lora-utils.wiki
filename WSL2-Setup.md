@@ -4,7 +4,7 @@ This is a guide under construction for setting up your WSL2 environment for Stab
 
 Why run on WSL2 when you can run on Windows? The main reasons for WSL2 on its own are as follows:
 * You will have better performance due to extra optimizations only available on Linux (a 16% increase over native Windows on my 3090)
-* Better software support on packages like Bitsandbytes and Triton are either only on Linux or update more frequently on Linux
+* Better software support on packages like Bitsandbytes and Triton, which are either only on Linux or update more frequently on Linux
 
 We will also be setting up Conda for better managing your Python environments.  When using AUTOMATIC1111's webui alongside Kohya-ss and possibly other utilities using the default venv arrangement, you may end up installing several copies of large machine learning libraries like Pytorch, which is a bit of a waste of drive space.  Conda has a few advantages:
 * Packages on Conda's repositories can often be downloaded and installed much faster since Conda will download packages in parallel.
